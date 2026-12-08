@@ -1,0 +1,14 @@
+.home h1{
+    color: blue;
+    
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.home #logo{
+    width: 3%;
+    height: 50px;
+}
+.home #header{
+    background-color: lightblue;
+    height: 100px;
+}

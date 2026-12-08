@@ -1,0 +1,100 @@
+.home{
+    background-color:lightgreen;
+
+}
+/*nav bar*/
+#logo{
+    height:20px;
+    width:25px;
+    padding:1px;
+}
+nav{
+    background-color:lightblue;
+    padding:10px;
+    border-radius:10px;
+
+}
+nav button{
+    background-color:lightgreen;
+    border-radius:10px;
+    margin:5px;
+}
+a{
+    text-decoration:none;
+    color:black;
+    margin:1px;
+}
+#nav-buttons{
+    padding:10px;
+    margin-left:250px; 
+    margin-top:-30px;   
+    
+}
+/*heading tags*/
+#header h1{
+    text-align:center;
+   
+}
+h2{
+    margin-left:50px;
+    color:blue;
+    font-style:italic;
+    font-family:verdana;
+}
+h3{
+    margin-left:50px;
+    color:blue;
+    font-style:italic;
+    font-family:verdana;
+}
+h4{
+    margin-left:50px;
+    color:blue;
+    font-style:italic;
+    font-family:verdana;
+}   
+h5{
+    margin-left:50px;
+    color:blue;
+    font-style:italic;
+    font-family:verdana;
+}  h6{
+    margin-left:50px;
+    color:blue;
+    font-style:italic;
+    font-family:verdana;
+}  
+/*table*/
+#table{
+    text-align:center;
+    color:tomato;
+}
+table{
+    width:100%;
+    background-color:grey;
+   border:1px solid black;
+   border-radius:10px;
+}
+th,td{
+  
+    padding:10px;
+    
+}
+th{
+    background-color:rgb(147, 72, 113);
+    text-align:center;
+}
+td{
+    background-color:rgb(220, 220, 220);
+    text-align:left;
+}
+#image{
+    text-align:center;
+    color:purple;
+}
+#main image{
+    width: 100px;
+    height: 100%;
+}
+
+
