@@ -1,0 +1,19 @@
+.container{
+    background-color: chartreuse;
+    display:grid;
+    grid-template-rows: 100px 500px 100px;
+}
+.header{
+    background-color: red;
+
+}
+.nav-bar img{
+    width: 10px;
+    height: auto;
+}
+.content{
+    background-color: blue;
+}
+.footer{
+    background-color: yellow;
+}
