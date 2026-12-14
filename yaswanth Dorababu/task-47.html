@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Wireless headphones product details and order form">
+<title>Task 47 - Product Details</title>
+</head>
+<body>
+
+  <h1>SoundWave Pro Wireless Headphones</h1>
+
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAissOxQsV_qqpzj42N2h4vVhoTAXHFYzKfSfrfFtIMQ&s=10" alt="SoundWave Pro Headphones" width="400" height="300">
+  
+
+
+    <h2>Description</h2>
+    <p>Comfortable over-ear wireless headphones with deep bass, clear sound and long battery life for study, travel and work.</p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Bluetooth 5.3 connectivity</li>
+      <li>40 hours battery backup</li>
+      <li>Active noise reduction</li>
+      <li>Built-in microphone</li>
+      <li>Foldable design</li>
+    </ul>
+  
+    <h2>Price</h2>
+    <p><del>&#8377;3,999</del> <strong>&#8377;2,499</strong> (37% off)</p>
+  
+    <h2>Order Form</h2>
+    <form >
+      <p><label>Name: <input type="text" name="name" required></label></p>
+      <p><label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}" required></label></p>
+      <p><label>Delivery Address:<br><textarea name="address" rows="3" cols="40" required></textarea></label></p>
+      <p><label>Colour:
+        <select name="colour">
+          <option>Black</option>
+          <option>Blue</option>
+          <option>White</option>
+        </select></label></p>
+      <p><label>Quantity: <input type="number" name="qty" min="1" max="10" value="1"></label></p>
+      <p>Payment:
+        <label><input type="radio" name="pay" value="cod" checked> Cash on Delivery</label>
+        <label><input type="radio" name="pay" value="upi"> UPI</label>
+      </p>
+      <button type="submit">Place Order</button>
+    </form>
+  
+
+</body>
+</html>

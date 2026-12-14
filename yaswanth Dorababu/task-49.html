@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Customer feedback form">
+<title>Task 49 - Customer Feedback</title>
+</head>
+<body>
+<h1>Customer Feedback</h1>
+<p>We value your opinion. Please take a minute to rate your experience.</p>
+
+<form >
+  <p><label>Name: <input type="text" name="name" required></label></p>
+  <p><label>Email: <input type="email" name="email"></label></p>
+
+  
+    <label><input type="radio" name="rating" value="5" required> 5 - Excellent</label><br>
+    <label><input type="radio" name="rating" value="4"> 4 - Good</label><br>
+    <label><input type="radio" name="rating" value="3"> 3 - Average</label><br>
+    <label><input type="radio" name="rating" value="2"> 2 - Poor</label><br>
+    <label><input type="radio" name="rating" value="1"> 1 - Very Poor</label>
+
+
+  
+    <label><input type="checkbox" name="liked" value="quality"> Product quality</label><br>
+    <label><input type="checkbox" name="liked" value="service"> Customer service</label><br>
+    <label><input type="checkbox" name="liked" value="price"> Pricing</label><br>
+    <label><input type="checkbox" name="liked" value="delivery"> Delivery speed</label>
+  
+
+  <p><label>Comments:<br>
+    <textarea name="comments" rows="5" cols="45" placeholder="Tell us more..."></textarea></label></p>
+
+  <button type="submit">Submit Feedback</button>
+</form>
+</body>
+</html>

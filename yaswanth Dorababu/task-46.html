@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Job application form">
+<title>Task 46 - Job Application Form</title>
+</head>
+<body>
+<h1>Job Application Form</h1>
+
+<form >
+    <p><label>Full Name: <input type="text" name="name" required></label></p>
+    <p><label>Email: <input type="email" name="email" required></label></p>
+    <p><label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}" required></label></p>
+    <p><label>Date of Birth: <input type="date" name="dob" required></label></p>
+    <p>Gender:
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </p>
+    <p><label>Address:<br><textarea name="address" rows="3" cols="40"></textarea></label></p>
+
+
+  
+    <p><label>Highest Qualification:
+      <select name="qualification" required>
+        <option value="">-- Select --</option>
+        <option>Intermediate</option>
+        <option>Diploma</option>
+        <option>Degree</option>
+        <option>Post Graduation</option>
+      </select></label></p>
+    <p><label>Institution: <input type="text" name="institution"></label></p>
+    <p><label>Year of Passing: <input type="number" name="year" min="2000" max="2030"></label></p>
+    <p><label>Percentage: <input type="text" name="score"></label></p>
+
+  
+    <legend>Skills</legend>
+    <label><input type="checkbox" name="skills" value="html"> HTML</label>
+    <label><input type="checkbox" name="skills" value="css"> CSS</label>
+    <label><input type="checkbox" name="skills" value="js"> JavaScript</label>
+    <label><input type="checkbox" name="skills" value="linux"> Linux</label>
+    <label><input type="checkbox" name="skills" value="comm"> Communication</label>
+
+    <legend>Resume Upload</legend>
+    <p><label>Upload Resume : <input type="file" name="resume" accept=".pdf,.doc,.docx" required></label></p>
+  
+
+
+    <legend>Declaration</legend>
+    <label><input type="checkbox" name="declaration" required> I declare that the information given above is true and correct.</label>
+
+
+  <p>
+    <button type="submit">Submit Application</button>
+    <button type="reset">Reset</button>
+  </p>
+</form>
+</body>
+</html>
